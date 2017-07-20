@@ -10,6 +10,8 @@ The calculations are based on this publication  _"Moore, R. D. "Slug injection u
 If you are interested about the method have a look at it!
 
 Basically, just uploading the .csv file and touching few numbers to select the peak and the background conductivity, it calculates the Discharge and the time of the peak, which we use to estimate the water travel time in streams.
+Then you can save the plot with the name and site that you studied.
 
+If you didn't do a calibration in the field, with stream water and its temperature, I have a small function to estimate the conversion factor of Conductivity to NaCl. To read more about it check this other git I have: https://github.com/gmrocher/Sal_Cond_Temp/wiki
 
 
