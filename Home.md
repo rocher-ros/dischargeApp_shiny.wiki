@@ -12,4 +12,4 @@ If you are interested about the method have a look at it!
 Basically, just uploading the .csv file and touching few numbers to select the peak and the background conductivity, it calculates the Discharge and the time of the peak, which we use to estimate the water travel time in streams.
 
 
-Developed by G. Rocher-Ros (2016), for internal use at Umeå University. Any third party use is under the users' responsibility. For any questions contact gerardrocher (at) gmail (dot) com
+
