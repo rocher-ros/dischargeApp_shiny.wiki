@@ -5,4 +5,5 @@ This app is intended to measure discharge using a slug injection of salt, it req
 The calculations are based on this publication  _"Moore, R. D. "Slug injection using salt in solution." Streamline Watershed Management Bulletin 8.2 (2005): 1-6."_
 If you are interested about the method have a look at it!
 
-Developed by G. Rocher-Ros (2016), for internal use at Umeå University. Any third party use is under the users' responsability. For any questions contact gerardrocher (at) gmail (dot) com
+
+Developed by G. Rocher-Ros (2016), for internal use at Umeå University. Any third party use is under the users' responsibility. For any questions contact gerardrocher (at) gmail (dot) com
