@@ -1,0 +1,1 @@
+Developed by G. Rocher-Ros (2016), for internal use at Umeå University. Any third party use is under the users' responsibility. For any questions contact gerardrocher (at) gmail (dot) com
